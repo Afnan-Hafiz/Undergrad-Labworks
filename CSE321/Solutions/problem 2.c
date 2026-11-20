@@ -14,7 +14,6 @@ void *maker(void *arg);
 void *supplier(void *arg);
 
 int main(){
-	printf("Enter the number of times the supplier places ingredients:\n");
 	scanf("%d", &N);
 	srand(time(NULL));
 
